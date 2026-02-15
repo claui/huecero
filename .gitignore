@@ -1,0 +1,8 @@
+/debian/.debhelper/generated/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/huecero/
+/debian/huecero.*.debhelper
+/debian/huecero.substvars
+/.pc/
+*.log

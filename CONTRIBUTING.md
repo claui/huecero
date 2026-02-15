@@ -29,3 +29,19 @@ To execute the linter, run:
 ```shell
 shellcheck bin/* libexec/*.bash
 ```
+
+### Rebuild `huecero-local` for Arch Linux packaging tests
+
+From a clean Git working tree, run:
+
+```bash
+(
+  set -ex
+  git add -p -- contrib/archlinux/huecero-local/PKGBUILD
+  rm -fv contrib/archlinux/huecero-local/*.tar.zst
+  env -C contrib/archlinux/huecero-local makepkg -cfs
+  git checkout -- contrib/archlinux/huecero-local/PKGBUILD
+  namcap contrib/archlinux/huecero-local/PKGBUILD
+  sudo pacman -U contrib/archlinux/huecero-local/*.tar.zst
+)
+```

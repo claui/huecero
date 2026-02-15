@@ -1,5 +1,6 @@
 {
   "recommendations": [
+    "claui.packaging",
     "davidanson.vscode-markdownlint",
     "editorconfig.editorconfig",
     "redhat.vscode-yaml",

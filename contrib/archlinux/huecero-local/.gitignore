@@ -1,0 +1,6 @@
+/src/
+/pkg/
+/huecero/
+*.log
+*.pkg.*
+*.tar.*

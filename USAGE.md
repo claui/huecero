@@ -17,7 +17,7 @@ huecero [OPTIONS] COMMAND [ARG ...]
 : Searches for new devices.
 
 `lights:new`
-: Adds a new device.
+: Reports newly-found devices after a search.
 
 `lights:delete ID`
 : Deletes a device by ID.

@@ -65,7 +65,8 @@ __huecero_hue_post() {
   path="${1?}"
   id="${2:-}"
 
-  set -- curl -k -s -d "${id:-'{}'}" -X POST
+  set -- curl -k -s -d "${id:-'{}'}" \
+    -H 'Content-Type: application/json' -X POST
   cmd_line_original=("$@" "${base?}${path}")
   cmd_line_redacted=("$@" "${base_redacted?}${path}")
   if [[ "${debug}" -ne 0 ]]; then

@@ -8,6 +8,7 @@ function parse_options {
       -b|--bridge)
         shift
         _set_bridge "${1}"
+        shift
         ;;
       -d|--debug)
         debug=1
@@ -30,6 +31,7 @@ function parse_options {
         subcmd="${1}"
         shift
         subcmd_args=("$@")
+        break;
         ;;
     esac
   done
